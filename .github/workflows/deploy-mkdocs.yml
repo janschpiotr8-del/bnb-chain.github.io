@@ -40,4 +40,5 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./site
-          cname: docs.bnbchain.org
+          cname: KAI-Sigil_Glyph_v1-90061310253_a9fd5523a3_Φkey16HHYisqaJKHNWW9CSKNAu4H2miyYi2fzd
+      
